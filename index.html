@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Mahmoud Elsayed — Front-End Developer portfolio"
+    />
+
+    <title>Mahmoud Elsayed | Front-End Developer</title>
+    <link rel="icon" type="image/png" href="img/LOGO.jpeg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Cursor & Background Effects -->
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav-wrap">
+        <a href="#home" class="logo" aria-label="Mahmoud Elsayed home">
+          <span class="logo-text"> MAHMOUD <span>3LOMANGY.</span> </span>
+        </a>
+
+        <nav class="nav" id="nav">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#services">Services</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+            type="button"
+          >
+            <span class="theme-icon">☼</span>
+          </button>
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            type="button"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span></span>
+              HELLO, I'M
+            </div>
+
+            <h1>
+              Mahmoud<br />
+              Elsayed
+            </h1>
+
+            <div class="role-line">
+              <span class="role-static">I'm a </span>
+              <span id="typedRole"></span>
+              <span class="caret">|</span>
+            </div>
+
+            <p class="hero-description">
+              I build clean, responsive and engaging web experiences that turn
+              ideas into interfaces people enjoy using.
+            </p>
+
+            <div class="hero-buttons">
+              <a class="btn btn-primary" href="#projects">
+                View My Work <span>↗</span>
+              </a>
+
+              <a class="btn btn-ghost" href="#contact">
+                Let's Talk <span>↗</span>
+              </a>
+            </div>
+
+            <div class="quick-stats">
+              <div>
+                <strong>5+</strong>
+                <span>Projects</span>
+              </div>
+
+              <div>
+                <strong>3+</strong>
+                <span>Certificates</span>
+              </div>
+
+              <div>
+                <strong>100%</strong>
+                <span>Passion</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal delay-1">
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+
+            <div class="profile-card">
+              <div class="profile-top">
+                <span>FRONT-END</span>
+
+                <span class="live-dot">
+                  <i></i>
+                  Available
+                </span>
+              </div>
+
+              <div class="profile-art">
+                <img src="img/1.jfif" alt="Mahmoud Elsayed" />
+              </div>
+            </div>
+
+            <div class="floating-badge badge-code">
+              <span>&lt;/&gt;</span>
+
+              <div>
+                <strong>Clean Code</strong>
+                <small>HTML · CSS · JS</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#about">
+          <span></span>
+          SCROLL
+        </a>
+      </section>
+
+      <!-- About -->
+      <section class="section section-soft" id="about">
+        <div class="container about-grid">
+          <div class="about-left reveal">
+            <span class="section-number">01 / ABOUT</span>
+
+            <div class="profile-art">
+              <img src="img/3.jfif" alt="Mahmoud Elsayed" />
+            </div>
+          </div>
+
+          <div class="about-content reveal delay-1">
+            <h2 class="about-title eyebrow">
+              <span></span>
+              About Me
+            </h2>
+
+            <p class="lead">
+              I'm a Front-End Developer who cares about the details — from the
+              first pixel to the final interaction.
+            </p>
+
+            <p>
+              I enjoy transforming designs and ideas into fast, responsive
+              websites using HTML, CSS, JavaScript, Bootstrap and modern
+              front-end techniques. My goal is simple: make every screen feel
+              clear, useful and memorable.
+            </p>
+
+            <div class="about-pills">
+              <span>Responsive Design</span>
+              <span>Clean UI</span>
+              <span>Modern Layouts</span>
+              <span>Performance</span>
+            </div>
+
+            <a
+              href="certificate/Mahmoud_Elsayed_Ali_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ultra-cv-btn"
+            >
+              <span class="glow-border"></span>
+
+              <span class="btn-content">
+                <span class="btn-text">Download CV</span>
+
+                <svg
+                  class="btn-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                  ></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-title-row reveal">
+            <div>
+              <span class="section-number">02 / SKILLS</span>
+              <h2>What I work with</h2>
+            </div>
+
+            <p>
+              Tools and technologies I use to turn concepts into polished web
+              experiences.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-icon">01</div>
+              <h3>HTML5</h3>
+              <p>Semantic, accessible and well-structured markup.</p>
+
+              <div class="skill-bar">
+                <span style="--progress: 95%"></span>
+              </div>
+
+              <b>95%</b>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-icon">02</div>
+              <h3>CSS3</h3>
+              <p>Responsive layouts, animations and modern styling.</p>
+
+              <div class="skill-bar">
+                <span style="--progress: 90%"></span>
+              </div>
+
+              <b>90%</b>
+            </div>
+
+            <div class="skill-card reveal delay-2">
+              <div class="skill-icon">03</div>
+              <h3>JavaScript</h3>
+              <p>Interactive UI and dynamic browser experiences.</p>
+
+              <div class="skill-bar">
+                <span style="--progress: 78%"></span>
+              </div>
+
+              <b>78%</b>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-icon">04</div>
+              <h3>Bootstrap</h3>
+              <p>Fast, responsive interfaces with reusable components.</p>
+
+              <div class="skill-bar">
+                <span style="--progress: 88%"></span>
+              </div>
+
+              <b>88%</b>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section section-soft" id="services">
+        <div class="container">
+          <div class="section-title-row reveal">
+            <div>
+              <span class="section-number">03 / SERVICES</span>
+              <h2>What I can build</h2>
+            </div>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <span class="service-no">01</span>
+
+              <div class="service-icon">◈</div>
+
+              <h3>Landing Pages</h3>
+
+              <p>
+                High-converting, responsive landing pages with a strong visual
+                hierarchy and clear calls to action.
+              </p>
+
+              <a href="#contact">Discuss a project ↗</a>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-no">02</span>
+
+              <div class="service-icon">⟳</div>
+
+              <h3>Website Redesign</h3>
+
+              <p>
+                Upgrading outdated layouts and giving them a more modern,
+                responsive and user-friendly look.
+              </p>
+
+              <a href="#contact">Discuss a project ↗</a>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-no">03</span>
+
+              <div class="service-icon">✦</div>
+
+              <h3>Responsive Web Design</h3>
+
+              <p>
+                Creating websites that look great and work smoothly on all
+                devices including mobile, tablet and desktop.
+              </p>
+
+              <a href="#contact">Discuss a project ↗</a>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-no">04</span>
+
+              <div class="service-icon">⌘</div>
+
+              <h3>UI Implementation</h3>
+
+              <p>
+                Pixel-conscious front-end implementation from a design,
+                reference or existing concept.
+              </p>
+
+              <a href="#contact">Discuss a project ↗</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section experience-section" id="experience">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-number">04 / EXPERIENCE</span>
+            <h2>My learning journey</h2>
+          </div>
+
+          <div class="timeline">
+            <!-- Experience 01 -->
+            <article class="timeline-item reveal delay-1">
+              <div class="timeline-marker">
+                <span></span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="timeline-date">March — 2026</div>
+
+                <div class="timeline-card">
+                  <span class="timeline-index">01</span>
+
+                  <h3>
+                    Web Designer Training<br />
+                    <small>NTI — National Telecommunication Institute</small>
+                  </h3>
+
+                  <p>
+                    Practical training program focused on Front-End Web
+                    Development at NTI, covering core technologies like HTML,
+                    CSS, JavaScript and Bootstrap, alongside freelancing
+                    foundations and essential technical skills.
+                  </p>
+
+                  <div class="tag-row">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JS</span>
+                    <span>Bootstrap</span>
+                    <span>Training</span>
+                    <span>Freelancing</span>
+                  </div>
+
+                  <a
+                    href="certificate/Mahmoud Elsayed -NTI.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="custom-btn"
+                  >
+                    <span>View Certificate</span>
+
+                    <svg
+                      class="custom-btn-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M21 3L3 10.53v0.94l6.75 2.78L12.53 21h0.94L21 3z"
+                      ></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Experience 02 -->
+            <article class="timeline-item reveal delay-2">
+              <div class="timeline-marker">
+                <span></span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="timeline-date">Jan — 2026</div>
+
+                <div class="timeline-card">
+                  <span class="timeline-index">02</span>
+
+                  <h3>
+                    AI Training<br />
+                    <small>British University Collaboration</small>
+                  </h3>
+
+                  <p>
+                    Intensive training program covering core AI concepts,
+                    Machine Learning fundamentals, Python applications, and data
+                    handling techniques under academic supervision at the
+                    British University in Egypt.
+                  </p>
+
+                  <div class="tag-row">
+                    <span>AI</span>
+                    <span>Machine Learning</span>
+                    <span>Python</span>
+                    <span>BUE Training</span>
+                  </div>
+
+                  <a
+                    href="certificate/BRITISH-UNIVERSITY.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="custom-btn"
+                  >
+                    <span>View Certificate</span>
+
+                    <svg
+                      class="custom-btn-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M21 3L3 10.53v0.94l6.75 2.78L12.53 21h0.94L21 3z"
+                      ></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Experience 03 -->
+            <article class="timeline-item reveal delay-2">
+              <div class="timeline-marker">
+                <span></span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="timeline-date">Nov — 2025</div>
+
+                <div class="timeline-card">
+                  <span class="timeline-index">03</span>
+
+                  <h3>
+                    Front-End Training<br />
+                    <small>Mahara-Tech Platform</small>
+                  </h3>
+
+                  <p>
+                    Basic online training focused on web design fundamentals,
+                    learning how to build and style responsive web pages using
+                    HTML and CSS.
+                  </p>
+
+                  <div class="tag-row">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Mahara-Tech</span>
+                    <span>Self-Learning</span>
+                  </div>
+
+                  <a
+                    href="certificate/Certificate_Mahara-Teck.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="custom-btn"
+                  >
+                    <span>View Certificate</span>
+
+                    <svg
+                      class="custom-btn-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M21 3L3 10.53v0.94l6.75 2.78L12.53 21h0.94L21 3z"
+                      ></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Experience 04 -->
+            <article class="timeline-item reveal delay-1">
+              <div class="timeline-marker">
+                <span></span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="timeline-date">2025</div>
+
+                <div class="timeline-card">
+                  <span class="timeline-index">04</span>
+
+                  <h3>
+                    Soft Skills Course<br />
+                    <small>Takenda Courses</small>
+                  </h3>
+
+                  <p>
+                    Intensive soft skills program focused on key professional
+                    interpersonal abilities, including interviewing techniques,
+                    leadership, time management, active communication and
+                    problem-solving skills.
+                  </p>
+
+                  <div class="tag-row">
+                    <span>Leadership</span>
+                    <span>Communication</span>
+                    <span>Time Management</span>
+                  </div>
+
+                  <a
+                    href="certificate/Mahmoud Elsayed Ali -soft skills.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="custom-btn"
+                  >
+                    <span>View Certificate</span>
+
+                    <svg
+                      class="custom-btn-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M21 3L3 10.53v0.94l6.75 2.78L12.53 21h0.94L21 3z"
+                      ></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section section-soft" id="projects">
+        <div class="container">
+          <div class="section-title-row reveal">
+            <div>
+              <span class="section-number">05 / PROJECTS</span>
+              <h2>Selected work</h2>
+            </div>
+
+            <div class="filters" id="filters">
+              <button class="filter active" data-filter="all" type="button">
+                All
+              </button>
+
+              <button class="filter" data-filter="business" type="button">
+                Business
+              </button>
+
+              <button class="filter" data-filter="ecommerce" type="button">
+                E-Commerce
+              </button>
+
+              <button class="filter" data-filter="ui" type="button">UI</button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 01 -->
+            <article
+              class="project-card project-large reveal"
+              data-category="business"
+            >
+              <div class="project-image project-one">
+                <img
+                  src="img/الاكل البيتي.webp"
+                  alt="Alakl Albayte Restaurant website"
+                  class="project-img"
+                />
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <span>01</span>
+                  <h3>Alakl Albayte Restaurant</h3>
+                </div>
+
+                <p>
+                  A modern, responsive landing page for authentic home-cooked
+                  meals, featuring custom food categories, interactive menus and
+                  a seamless ordering experience.
+                </p>
+
+                <div class="project-links">
+                  <span>HTML · CSS · Bootstrap</span>
+
+                  <a
+                    href="https://mahmoud51321.github.io/Restorant/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View project ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 02 -->
+            <article
+              class="project-card reveal delay-1"
+              data-category="business"
+            >
+              <div class="project-image project-one">
+                <img
+                  src="img/عقارات.jfif"
+                  alt="Property website project"
+                  class="project-img"
+                />
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <span>02</span>
+                  <h3>Property Website</h3>
+                </div>
+
+                <p>
+                  A modern, responsive real estate landing page featuring
+                  interactive property listings, advanced search filters and an
+                  intuitive booking experience.
+                </p>
+
+                <div class="project-links">
+                  <span>HTML · CSS · Bootstrap · JS</span>
+
+                  <a
+                    href="https://mahmoud51321.github.io/Property-Website/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View project ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 03 -->
+            <article
+              class="project-card reveal delay-2"
+              data-category="ecommerce"
+            >
+              <div class="project-image project-one">
+                <img
+                  src="img/e-commerce.jfif"
+                  alt="E-Commerce website project"
+                  class="project-img"
+                />
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <span>03</span>
+                  <h3>E-Commerce Website</h3>
+                </div>
+
+                <p>
+                  A modern, responsive e-commerce landing page featuring dynamic
+                  product catalogs, interactive category filters, a seamless
+                  shopping cart and an optimized checkout experience.
+                </p>
+
+                <div class="project-links">
+                  <span>HTML · CSS · Bootstrap</span>
+
+                  <a
+                    href="https://mahmoud51321.github.io/E-Commerce-Website/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View project ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 04 -->
+            <article class="project-card reveal" data-category="ui">
+              <div class="project-image project-one">
+                <img
+                  src="img/جيم.jfif"
+                  alt="Fitness Club website project"
+                  class="project-img"
+                />
+              </div>
+
+              <div class="project-info">
+                <div>
+                  <span>04</span>
+                  <h3>Fitness Club</h3>
+                </div>
+
+                <p>
+                  A dynamic, responsive fitness landing page featuring
+                  interactive class schedules, trainer profiles, membership
+                  plans and an easy online booking system.
+                </p>
+
+                <div class="project-links">
+                  <span>HTML · CSS · Bootstrap</span>
+
+                  <a
+                    href="https://mahmoud51321.github.io/Fitness-Club/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View project ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonial -->
+      <section class="section section-soft">
+        <div class="container testimonial reveal">
+          <span class="quote-mark">“</span>
+
+          <p>
+            Great design is not about adding more. It is about making the right
+            things feel effortless.
+          </p>
+
+          <span class="quote-line"></span>
+
+          <small>MY DESIGN PHILOSOPHY</small>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <span class="section-number">06 / CONTACT</span>
+
+            <h2>
+              Have an idea?<br />
+              Let's build it
+            </h2>
+
+            <p>
+              Tell me what you're working on and let's turn it into a clean,
+              useful and memorable web experience.
+            </p>
+
+            <div class="contact-details">
+              <a
+                href="https://wa.me/201032224681"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>WHATSAPP</span>
+                ↗
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/mahmoud-elsayed--"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>LINKEDIN</span>
+                ↗
+              </a>
+
+              <a
+                href="https://github.com/mahmoud51321"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>GITHUB</span>
+                ↗
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal delay-1" id="contactForm">
+            <label>
+              Your name
+
+              <input type="text" name="name" placeholder="John Doe" required />
+            </label>
+
+            <label>
+              Your email
+
+              <input
+                type="email"
+                name="email"
+                placeholder="john@example.com"
+                required
+              />
+            </label>
+
+            <label>
+              Tell me about your project
+
+              <textarea
+                name="message"
+                rows="5"
+                placeholder="I need a modern website..."
+                required
+              ></textarea>
+            </label>
+
+            <button class="btn btn-primary submit-btn" type="submit">
+              Send Message <span>↗</span>
+            </button>
+
+            <p class="form-note" id="formNote"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-wrap">
+        <span> © <span id="year"></span> Mahmoud Elsayed </span>
+
+        <span> Designed & built with intention. </span>
+
+        <a href="#home"> Back to top ↑ </a>
+      </div>
+    </footer>
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+      emailjs.init({
+        publicKey: "Ehnn57XrDAXnWcau-",
+      });
+    </script>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
