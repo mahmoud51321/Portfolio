@@ -2429,3 +2429,16 @@ body.dark .profile-art {
     font-size: 10px;
   }
 }
+/* ================================
+   Polish: skills notes
+================================ */
+
+.skill-used {
+  display: block;
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+}
