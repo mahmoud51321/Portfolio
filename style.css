@@ -2442,3 +2442,23 @@ body.dark .profile-art {
   font-size: 12px;
   font-weight: 600;
 }
+
+.project-featured {
+  grid-column: 1 / -1;
+}
+
+.project-featured .project-image {
+  height: 460px;
+}
+
+@media (max-width: 900px) {
+  .project-featured .project-image {
+    height: 290px;
+  }
+}
+
+@media (max-width: 900px) {
+  .project-featured .project-img {
+    object-fit: contain;
+  }
+}
