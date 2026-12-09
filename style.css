@@ -2448,12 +2448,12 @@ body.dark .profile-art {
 }
 
 .project-featured .project-image {
-  height: 620px;
+  height: 490px;
 }
 
 @media (max-width: 900px) {
   .project-featured .project-image {
-    height: 360px;
+    height: 290px;
   }
 }
 
