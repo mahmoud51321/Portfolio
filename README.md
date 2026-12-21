@@ -7,7 +7,7 @@ My personal portfolio site: projects, certificates and CV.
 ## What's inside
 - Home, About, Skills, Services, Experience, Projects and Contact sections
 - A projects section linking each project to its live site
-- Certificate PDFs and my CV under `certificate/`
+- Certificate PDFs under `certificate/`, and my CV at the repo root (`Mahmoud-Elsayed-CV.pdf`)
 - Responsive layout with scroll animations
 
 ## Stack
