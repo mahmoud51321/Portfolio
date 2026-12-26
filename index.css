@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@source "../src/**/*.jsx";
+@source "./*.jsx";
 
 @theme {
   --color-ink: #0b0a09;
