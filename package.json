@@ -1,0 +1,19 @@
+{
+  "name": "mahmoud-elsayed-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio site built with React and Tailwind CSS, deployed to GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.5"
+  }
+}
